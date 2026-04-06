@@ -6,6 +6,8 @@
   <title>AIAL — AI for All</title>
   <meta name="description" content="AIAL — AI for All. Tech coaching, AI products and workshops making artificial intelligence accessible to everyone." />
   <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>emailjs.init('ER0wrDn5fHfNjcg6F');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
@@ -20,6 +22,7 @@
         <li><a href="#mission">Mission</a></li>
         <li><a href="#services">Services</a></li>
         <li><a href="#products">Products</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
         <li><a href="#classes">Classes</a></li>
         <li><a href="#founder">About</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -33,26 +36,116 @@
   <section id="hero">
     <div class="hero-bg"></div>
     <div class="hero-particles" id="particles"></div>
-    <div class="hero-content">
-      <div class="hero-badge"><span class="badge-dot"></span> Now enrolling · Spring 2026</div>
-      <h1>AI for <span class="gradient-text">All</span></h1>
-      <p class="hero-sub">Coaching the people who build AI.<br/>Building AI for the people who need it.</p>
-      <p class="hero-desc">AIAL makes artificial intelligence accessible — through hands-on tech coaching, custom AI products, and real-world workshops. No jargon. No gatekeeping.</p>
-      <div class="hero-cta">
-        <a href="#classes" class="btn-primary">Explore Classes <i class="fas fa-arrow-right"></i></a>
-        <a href="#products" class="btn-outline">Our AI Products</a>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge"><span class="badge-dot"></span> Now enrolling · Spring 2026</div>
+        <h1>AI for <span class="gradient-text">All</span></h1>
+        <p class="hero-sub">Coaching the people who build AI.<br/>Building AI for the people who need it.</p>
+        <p class="hero-desc">AIAL makes artificial intelligence accessible — through hands-on tech coaching, custom AI products, and real-world workshops. No jargon. No gatekeeping.</p>
+        <div class="hero-cta">
+          <a href="#classes" class="btn-primary">Explore Classes <i class="fas fa-arrow-right"></i></a>
+          <a href="#products" class="btn-outline">Our AI Products</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">3</span><span class="stat-label">AI Products</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">11+</span><span class="stat-label">Years Experience</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Hands-On</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">Free</span><span class="stat-label">First Class</span></div>
+        </div>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-num">3</span><span class="stat-label">AI Products</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">11+</span><span class="stat-label">Years Experience</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Hands-On</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num">Free</span><span class="stat-label">First Class</span></div>
+      <div class="hero-photo">
+        <div class="hero-photo-frame">
+          <img src="sofia.jpeg" alt="Sofia Sekar — Founder of AIAL" />
+        </div>
+        <div class="hero-photo-tag"><i class="fas fa-map-marker-alt"></i> Premier League × Microsoft Azure</div>
       </div>
     </div>
     <div class="scroll-indicator"><span></span></div>
+  </section>
+
+  <!-- ── AI COMPANIES SCROLL ── -->
+  <div class="companies-strip">
+    <div class="companies-label">Powered by &amp; teaching the world's leading AI platforms</div>
+    <div class="companies-track-wrap">
+      <div class="companies-track">
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> OpenAI</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Anthropic</span>
+        <span class="company-pill"><i class="fab fa-google"></i> Google DeepMind</span>
+        <span class="company-pill"><i class="fab fa-microsoft"></i> Microsoft Azure</span>
+        <span class="company-pill"><i class="fab fa-meta"></i> Meta AI</span>
+        <span class="company-pill"><i class="fab fa-aws"></i> AWS</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Hugging Face</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> LangChain</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> LangGraph</span>
+        <span class="company-pill"><i class="fas fa-bolt"></i> Groq</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Mistral AI</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Cohere</span>
+        <span class="company-pill"><i class="fas fa-microchip"></i> NVIDIA</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Stability AI</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> xAI · Grok</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Perplexity</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Replicate</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> ChromaDB</span>
+        <!-- duplicate for seamless loop -->
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> OpenAI</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Anthropic</span>
+        <span class="company-pill"><i class="fab fa-google"></i> Google DeepMind</span>
+        <span class="company-pill"><i class="fab fa-microsoft"></i> Microsoft Azure</span>
+        <span class="company-pill"><i class="fab fa-meta"></i> Meta AI</span>
+        <span class="company-pill"><i class="fab fa-aws"></i> AWS</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Hugging Face</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> LangChain</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> LangGraph</span>
+        <span class="company-pill"><i class="fas fa-bolt"></i> Groq</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Mistral AI</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Cohere</span>
+        <span class="company-pill"><i class="fas fa-microchip"></i> NVIDIA</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Stability AI</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> xAI · Grok</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Perplexity</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> Replicate</span>
+        <span class="company-pill"><i class="fas fa-circle-dot"></i> ChromaDB</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── HOW IT WORKS ── -->
+  <section class="section how-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Getting Started</span>
+        <h2>How It Works</h2>
+        <p class="section-sub">Three simple steps to get started with AIAL</p>
+      </div>
+      <div class="how-grid">
+        <div class="how-step">
+          <div class="how-number">01</div>
+          <div class="how-icon"><i class="fas fa-hand-pointer"></i></div>
+          <h3>Pick Your Path</h3>
+          <p>Learner? Join a free class. Business? Explore our AI products &amp; services. Not sure? Drop us a message and we'll guide you.</p>
+          <a href="#classes" class="how-link">See Classes <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="how-connector"><i class="fas fa-chevron-right"></i></div>
+        <div class="how-step">
+          <div class="how-number">02</div>
+          <div class="how-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Learn &amp; Build</h3>
+          <p>Attend live sessions, build real projects, and get hands-on with the same tools used at Google, Microsoft, and Anthropic.</p>
+          <a href="#services" class="how-link">Our Services <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="how-connector"><i class="fas fa-chevron-right"></i></div>
+        <div class="how-step">
+          <div class="how-number">03</div>
+          <div class="how-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Ship It</h3>
+          <p>Walk away with deployed AI — whether that's a new skill, a working app, or an AI product live in your business.</p>
+          <a href="#products" class="how-link">See Products <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- ── MISSION ── -->
@@ -156,6 +249,45 @@
           <a href="#contact" class="btn-outline">Book a Workshop</a>
         </div>
 
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Legacy App Modernisation</h3>
+          <p>Got an old .NET, Java, or Python system that still works but needs AI? We add intelligent capabilities on top — no full rewrite needed.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> Add AI chat &amp; search to existing apps</li>
+            <li><i class="fas fa-check"></i> Layer LLMs over legacy databases</li>
+            <li><i class="fas fa-check"></i> Wrap old APIs with AI intelligence</li>
+            <li><i class="fas fa-check"></i> .NET · Java · Python · Any stack</li>
+          </ul>
+          <a href="#contact" class="btn-outline">Modernise My App</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-bolt"></i></div>
+          <h3>AI Automation</h3>
+          <p>Replace repetitive manual workflows with intelligent AI agents — document processing, data pipelines, report generation, and multi-system orchestration.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> End-to-end workflow automation</li>
+            <li><i class="fas fa-check"></i> Multi-agent pipelines (LangGraph)</li>
+            <li><i class="fas fa-check"></i> Connect any APIs &amp; data sources</li>
+            <li><i class="fas fa-check"></i> Runs 24/7 — no human needed</li>
+          </ul>
+          <a href="#contact" class="btn-outline">Automate My Workflow</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-bug"></i></div>
+          <h3>AI Bug Fixing &amp; Support</h3>
+          <p>Something broken in your AI stack? We diagnose and fix LLM hallucinations, RAG retrieval failures, broken agent loops, slow pipelines, and integration issues.</p>
+          <ul class="service-list">
+            <li><i class="fas fa-check"></i> RAG &amp; vector DB issues</li>
+            <li><i class="fas fa-check"></i> LLM prompt &amp; output failures</li>
+            <li><i class="fas fa-check"></i> Agent loops &amp; tool call errors</li>
+            <li><i class="fas fa-check"></i> Performance &amp; cost optimisation</li>
+          </ul>
+          <a href="#contact" class="btn-outline">Fix My AI</a>
+        </div>
+
       </div>
     </div>
   </section>
@@ -226,11 +358,125 @@
     </div>
   </section>
 
+  <!-- ── NEWSLETTER ── -->
+  <section id="newsletter" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Newsletter</span>
+        <h2>The <span class="gradient-text">AIAL Letter</span></h2>
+        <p class="section-sub">An AI agent reads the web so you don't have to — weekly drops on the latest AI tools, breakthroughs, and what it means for you</p>
+      </div>
+
+      <!-- Subscribe bar -->
+      <div class="newsletter-subscribe">
+        <div class="newsletter-subscribe-inner">
+          <div class="newsletter-subscribe-text">
+            <div class="nl-badge"><span class="badge-dot"></span> Published every Monday · Free forever</div>
+            <h3>Stay ahead of AI — without drowning in it</h3>
+            <p>Our AI agent scans 100+ sources every week — research papers, GitHub releases, company announcements — and distils it into a crisp 5-minute read. Written by AI, curated by Sofia.</p>
+            <ul class="nl-perks">
+              <li><i class="fas fa-check-circle"></i> Latest model releases &amp; what they mean</li>
+              <li><i class="fas fa-check-circle"></i> New AI tools you can use today</li>
+              <li><i class="fas fa-check-circle"></i> Breakthroughs explained in plain English</li>
+              <li><i class="fas fa-check-circle"></i> No fluff · No hype · Just signal</li>
+            </ul>
+          </div>
+          <form class="nl-form" onsubmit="handleNewsletter(event)">
+            <div class="nl-form-inner">
+              <div class="nl-agent-icon"><i class="fas fa-robot"></i></div>
+              <h4>Get the next issue</h4>
+              <p class="nl-form-sub">Join readers learning AI every week</p>
+              <div class="form-group">
+                <input type="text" id="nl-name" placeholder="Your first name" required />
+              </div>
+              <div class="form-group">
+                <input type="email" id="nl-email" placeholder="Your email address" required />
+              </div>
+              <button type="submit" class="btn-primary full-width">Subscribe Free <i class="fas fa-paper-plane"></i></button>
+              <p id="nl-note" class="form-note"></p>
+              <p class="nl-privacy"><i class="fas fa-lock"></i> No spam. Unsubscribe any time.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Recent issues -->
+      <div class="nl-issues-header">
+        <h3>Recent Issues</h3>
+        <span class="nl-agent-tag"><i class="fas fa-robot"></i> Written by AI Agent · Curated by Sofia</span>
+      </div>
+      <div class="nl-issues-grid">
+
+        <article class="nl-issue-card featured-issue">
+          <div class="nl-issue-meta">
+            <span class="nl-issue-num">Issue #003</span>
+            <span class="nl-issue-date"><i class="fas fa-calendar-alt"></i> 31 Mar 2026</span>
+            <span class="nl-tag hot">🔥 Trending</span>
+          </div>
+          <h4>GPT-5 is Here — and It Changes Everything</h4>
+          <p>OpenAI dropped GPT-5 with native multimodal reasoning, 1M token context, and a new "deep thinking" mode. We break down what's real, what's hype, and three things you can build with it today.</p>
+          <div class="nl-topics">
+            <span>GPT-5</span><span>OpenAI</span><span>Multimodal</span><span>Agents</span>
+          </div>
+          <a href="#newsletter" class="nl-read-link">Read full issue <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="nl-issue-card">
+          <div class="nl-issue-meta">
+            <span class="nl-issue-num">Issue #002</span>
+            <span class="nl-issue-date"><i class="fas fa-calendar-alt"></i> 24 Mar 2026</span>
+          </div>
+          <h4>Google Gemini 2.0 Ultra vs Claude 3.7 — The Real Benchmarks</h4>
+          <p>The model wars are heating up. We ran both on real tasks — coding, reasoning, RAG, and long-context — and the results might surprise you.</p>
+          <div class="nl-topics">
+            <span>Gemini</span><span>Claude</span><span>Benchmarks</span>
+          </div>
+          <a href="#newsletter" class="nl-read-link">Read full issue <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="nl-issue-card">
+          <div class="nl-issue-meta">
+            <span class="nl-issue-num">Issue #001</span>
+            <span class="nl-issue-date"><i class="fas fa-calendar-alt"></i> 17 Mar 2026</span>
+          </div>
+          <h4>The Rise of Agentic AI — Why 2026 Is the Year of Agents</h4>
+          <p>From AutoGPT to LangGraph to Claude Computer Use — we explain why AI agents are finally ready for production and what that means for developers and businesses.</p>
+          <div class="nl-topics">
+            <span>Agents</span><span>LangGraph</span><span>Automation</span>
+          </div>
+          <a href="#newsletter" class="nl-read-link">Read full issue <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+      </div>
+
+      <!-- How the agent works -->
+      <div class="nl-how">
+        <div class="nl-how-icon"><i class="fas fa-robot"></i></div>
+        <div class="nl-how-text">
+          <h4>How the AI Agent writes it</h4>
+          <p>Every week, a LangGraph agent autonomously scans arXiv, GitHub, TechCrunch, and AI company blogs — summarises the top stories, ranks them by impact, and drafts the newsletter. Sofia reviews, adds commentary, and hits send. Real intelligence, real curation.</p>
+        </div>
+        <div class="nl-how-steps">
+          <div class="nl-step"><i class="fas fa-search"></i><span>Scans 100+ sources</span></div>
+          <div class="nl-step-arrow"><i class="fas fa-chevron-right"></i></div>
+          <div class="nl-step"><i class="fas fa-filter"></i><span>Ranks by impact</span></div>
+          <div class="nl-step-arrow"><i class="fas fa-chevron-right"></i></div>
+          <div class="nl-step"><i class="fas fa-pen-nib"></i><span>Drafts newsletter</span></div>
+          <div class="nl-step-arrow"><i class="fas fa-chevron-right"></i></div>
+          <div class="nl-step"><i class="fas fa-user-check"></i><span>Sofia reviews</span></div>
+          <div class="nl-step-arrow"><i class="fas fa-chevron-right"></i></div>
+          <div class="nl-step"><i class="fas fa-paper-plane"></i><span>Lands in your inbox</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <!-- ── CLASSES ── -->
   <section id="classes" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">04 / Classes</span>
+        <span class="section-tag">05 / Classes</span>
         <h2>Upcoming AI Classes</h2>
         <p class="section-sub">Live online · Hands-on · Taught by a practising AI engineer</p>
       </div>
@@ -316,19 +562,19 @@
   <section id="founder" class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">05 / Founder</span>
+        <span class="section-tag">06 / Founder</span>
         <h2>Who's Behind AIAL</h2>
       </div>
       <div class="founder-grid">
         <div class="founder-card">
           <div class="founder-avatar">
-            <div class="avatar-ring"><div class="avatar-initials">SS</div></div>
+            <div class="avatar-ring"><img src="sofia.jpeg" alt="Sofia Sekar" class="avatar-photo" /></div>
           </div>
           <div class="founder-info">
             <h3>Sofia Sekar</h3>
             <p class="founder-title">Founder · Lead AI &amp; Full-Stack Engineer</p>
             <p>11+ years building enterprise AI and full-stack systems at TÜV SÜD, Tesco, West Pharma, and Bank of America. Currently completing an MSc in AI &amp; Machine Learning at the University of Bath.</p>
-            <p>AIAL is named after her daughter Aiyal — a reminder that the technology we build today shapes the world the next generation inherits.</p>
+            <p>AIAL is named after her daughter Aiyal — a reminder that the technology we build today shapes the world the next generation inherits. Built with love alongside her husband <strong>Tamilarasan Raman</strong>.</p>
             <div class="founder-highlights">
               <span><i class="fas fa-building"></i> TÜV SÜD · Tesco · Bank of America</span>
               <span><i class="fas fa-graduation-cap"></i> MSc AI &amp; ML — University of Bath</span>
@@ -337,7 +583,7 @@
             <div class="founder-links">
               <a href="https://sofeesekar.github.io" target="_blank"><i class="fas fa-globe"></i> Portfolio</a>
               <a href="https://github.com/SofeeSekar" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-              <a href="mailto:donsofia@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+              <a href="mailto:sofia.sekar@yahoo.com"><i class="fas fa-envelope"></i> Email</a>
             </div>
           </div>
         </div>
@@ -349,16 +595,16 @@
   <section id="contact" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">06 / Contact</span>
+        <span class="section-tag">07 / Contact</span>
         <h2>Get In Touch</h2>
         <p class="section-sub">Whether you want to join a class, build a product, or run a workshop — we'd love to hear from you.</p>
       </div>
       <div class="contact-grid">
         <div class="contact-text">
           <div class="contact-items">
-            <a href="mailto:donsofia@gmail.com" class="contact-item">
+            <a href="mailto:sofia.sekar@yahoo.com" class="contact-item">
               <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-              <div><strong>Email</strong><span>donsofia@gmail.com</span></div>
+              <div><strong>Email</strong><span>sofia.sekar@yahoo.com</span></div>
             </a>
             <a href="https://github.com/SofeeSekar" target="_blank" class="contact-item">
               <div class="contact-icon"><i class="fab fa-github"></i></div>
@@ -374,15 +620,15 @@
             </div>
           </div>
         </div>
-        <form class="contact-form" onsubmit="handleContact(event)">
+        <form class="contact-form" id="contact-form" onsubmit="handleContact(event)">
           <div class="form-group">
-            <input type="text" placeholder="Your Name" required />
+            <input type="text" name="from_name" placeholder="Your Name" required />
           </div>
           <div class="form-group">
-            <input type="email" placeholder="Your Email" required />
+            <input type="email" name="from_email" placeholder="Your Email" required />
           </div>
           <div class="form-group">
-            <select required>
+            <select name="interest" required>
               <option value="" disabled selected>I'm interested in…</option>
               <option>Joining a class</option>
               <option>1-on-1 mentoring</option>
@@ -392,9 +638,9 @@
             </select>
           </div>
           <div class="form-group">
-            <textarea rows="4" placeholder="Tell us more…" required></textarea>
+            <textarea rows="4" name="message" placeholder="Tell us more…" required></textarea>
           </div>
-          <button type="submit" class="btn-primary full-width">Send Message <i class="fas fa-paper-plane"></i></button>
+          <button type="submit" class="btn-primary full-width" id="contact-submit">Send Message <i class="fas fa-paper-plane"></i></button>
           <p class="form-note" id="form-note"></p>
         </form>
       </div>
@@ -411,7 +657,7 @@
       <p class="footer-copy">Founded by <strong>Sofia Sekar</strong> · London, UK · <span id="year"></span></p>
       <div class="footer-links">
         <a href="https://github.com/SofeeSekar" target="_blank"><i class="fab fa-github"></i></a>
-        <a href="mailto:donsofia@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="mailto:sofia.sekar@yahoo.com"><i class="fas fa-envelope"></i></a>
         <a href="https://sofeesekar.github.io" target="_blank"><i class="fas fa-user"></i></a>
       </div>
     </div>
@@ -437,6 +683,73 @@
         <p>Confirmation email on its way. Your calendar invite has downloaded — open it to add to Google Calendar, Apple Calendar, or Outlook.</p>
         <button class="btn-outline full-width" id="modal-done">Close</button>
       </div>
+    </div>
+  </div>
+
+  <!-- ── AIYAL CHATBOT ── -->
+  <div id="aiyal-chat">
+    <div id="aiyal-window" class="aiyal-window" style="display:none;">
+      <div class="aiyal-header">
+        <div class="aiyal-header-left">
+          <div class="aiyal-avatar">
+          <div class="robot-mini">
+            <div class="rm-antenna"><div class="rm-ball"></div></div>
+            <div class="rm-head"><div class="rm-eye"></div><div class="rm-eye"></div></div>
+          </div>
+        </div>
+          <div>
+            <div class="aiyal-name">Aiyal</div>
+            <div class="aiyal-status"><span class="aiyal-dot"></span> Online · AI Assistant</div>
+          </div>
+        </div>
+        <button class="aiyal-close" id="aiyal-close-btn"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="aiyal-messages" id="aiyal-messages">
+        <div class="aiyal-msg bot">
+          <div class="aiyal-bubble">Hey! I'm <strong>Aiyal</strong> 👋 — AIAL's AI assistant.<br/>Ask me about classes, services, the newsletter, or anything AI!</div>
+        </div>
+      </div>
+      <div class="aiyal-quick-replies" id="aiyal-quick">
+        <button data-q="What classes do you offer?">Classes 📚</button>
+        <button data-q="Tell me about your services">Services 🤖</button>
+        <button data-q="How does the newsletter work?">Newsletter 📰</button>
+        <button data-q="How do I get in touch?">Contact 📬</button>
+      </div>
+      <div class="aiyal-input-row">
+        <input type="text" id="aiyal-input" placeholder="Ask Aiyal anything..." />
+        <button id="aiyal-send-btn"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+    <div class="aiyal-robot-wrap" id="aiyal-launcher">
+      <!-- Speech bubble -->
+      <div class="aiyal-bubble-hi" id="aiyal-hi-bubble">
+        <span>Hi! I'm Aiyal 👋<br/>Ask me anything!</span>
+        <button class="aiyal-hi-dismiss" id="aiyal-hi-dismiss">✕</button>
+      </div>
+      <!-- Cute robot -->
+      <div class="aiyal-robot">
+        <!-- Antenna -->
+        <div class="robot-antenna">
+          <div class="robot-antenna-ball"></div>
+          <div class="robot-antenna-stem"></div>
+        </div>
+        <!-- Head -->
+        <div class="robot-head">
+          <div class="robot-eyes">
+            <div class="robot-eye"><div class="robot-pupil"></div></div>
+            <div class="robot-eye"><div class="robot-pupil"></div></div>
+          </div>
+          <div class="robot-mouth"></div>
+        </div>
+        <!-- Body -->
+        <div class="robot-body">
+          <div class="robot-chest-light"></div>
+        </div>
+        <!-- Arms -->
+        <div class="robot-arm robot-arm-left"></div>
+        <div class="robot-arm robot-arm-right waving"></div>
+      </div>
+      <div class="aiyal-robot-label">Ask Aiyal</div>
     </div>
   </div>
 
